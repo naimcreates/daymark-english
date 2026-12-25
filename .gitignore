@@ -15,3 +15,9 @@ node_modules/
 *access*.txt
 *.backup
 *.log
+
+/docs/LAUNCH-BN.md
+/scripts/github-private.sh
+/course.json
+*backup*.json
+*Backup*.json

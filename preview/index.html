@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fffdf6" />
+    <title>Daymark · বিনামূল্যে একটি পাঠ</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="sample.css" />
+    <script defer src="sample.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img width="40" height="40" src="assets/mark.svg" alt="" />Daymark</a
+      ><a href="#outline">কোর্সে কী আছে</a>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <small>ENGLISH IN 90 DAYS</small>
+          <h1>ইংরেজিতে প্রথম কথাটা<br />আজই বলো।</h1>
+          <p>
+            বাংলায় বুঝে ইংরেজিতে বলো, তারপর নিজের ভাষায় লেখো। শূন্য থেকে শুরু করার জন্য প্রতিদিন একটি করে পাঠ।
+          </p>
+          <a class="action" href="#try">নমুনা পাঠ শুরু করো <span>↓</span></a>
+        </div>
+        <img class="student" src="assets/hello.png" alt="" />
+      </section>
+      <section id="try">
+        <small>FREE LESSON · 03 MIN</small>
+        <h2>নতুন কারও সঙ্গে পরিচয়</h2>
+        <div class="columns">
+          <div>
+            <h3>১. দুজনের কথাই জোরে বলো</h3>
+            <div class="chat">
+              <b lang="en">Hi, I’m Maya. What’s your name?</b>হাই, আমি মায়া। তোমার নাম কী?
+            </div>
+            <div class="chat answer">
+              <b lang="en">I’m Sami. Nice to meet you!</b>আমি সামি। পরিচিত হয়ে ভালো লাগল!
+            </div>
+            <div class="chat"><b lang="en">Nice to meet you too.</b>আমারও ভালো লাগল।</div>
+            <p>এবার স্ক্রিন থেকে চোখ সরিয়ে নিজের নাম দিয়ে উত্তর দাও।</p>
+          </div>
+          <div class="work">
+            <h3>২. শূন্যস্থান পূরণ করো</h3>
+            <p lang="en" class="phrase">Nice to ___ you!</p>
+            <div id="answers"><button>met</button><button>meet</button><button>meeting</button></div>
+            <p id="result" aria-live="polite">সঠিক শব্দটি বেছে নাও।</p>
+            <label for="myline">৩. নিজের পরিচয় দুই বাক্যে লেখো</label>
+            <textarea
+              spellcheck="true"
+              lang="en"
+              id="myline"
+              rows="3"
+              maxlength="350"
+              placeholder="Hi, I’m … I’m from …"
+            ></textarea>
+            <div class="tools"><span id="words">0 words</span><button id="reset">আবার করো</button></div>
+            <details>
+              <summary>উদাহরণ দেখো</summary>
+              <p lang="en">Hi, I’m Maya. I’m from Sylhet.</p>
+              <p>I’m মানে I am। জন্মস্থান বা শহরের আগে from ব্যবহার করো।</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="outline">
+        <small>COURSE ROADMAP</small>
+        <h2>৯০ দিনে যা অনুশীলন করবে</h2>
+        <div class="months">
+          <article>
+            <b>দিন ১–৩০</b>
+            <h3>প্রতিদিনের কথা</h3>
+            <p>নিজের পরিচয়, দৈনন্দিন কাজ, প্রশ্ন করা ও উত্তর দেওয়া।</p>
+          </article>
+          <article>
+            <b>দিন ৩১–৬০</b>
+            <h3>গল্প আর পরিকল্পনা</h3>
+            <p>আগের ঘটনা বর্ণনা, ভবিষ্যতের পরিকল্পনা ও ছোট বার্তা লেখা।</p>
+          </article>
+          <article>
+            <b>দিন ৬১–৯০</b>
+            <h3>নিজের মতামত</h3>
+            <p>কারণ দিয়ে মত প্রকাশ, গুছিয়ে লেখা ও কথোপকথন চালিয়ে যাওয়া।</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <strong>Daymark</strong>এটি একটি নমুনা পাঠ। ভর্তি এখনো শুরু হয়নি। এখানে তোমার লেখা সংরক্ষণ করা হয় না।
+    </footer>
+  </body>
+</html>

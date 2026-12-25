@@ -1,0 +1,14 @@
+{
+  "name": "daymark-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual 90-day English practice with a separate opt-in sampler",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "demo": "node scripts/build.mjs --demo",
+    "test": "node scripts/check.mjs"
+  }
+}

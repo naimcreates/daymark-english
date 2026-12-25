@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f9f6">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Daymark · Your English course</title>
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css">
+<style>
+#gate{display:grid;min-height:100vh;min-height:100dvh;place-items:center;padding:36px 22px;background:#f7f9f6}#gate .wrap{width:min(930px,100%)}#gate .word{display:flex;gap:10px;align-items:center;font-weight:800;font-size:26px;letter-spacing:-1.4px;margin:0 0 24px}
+#gate .gatebox{border-radius:28px;border:1px solid #dce6df;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:white;box-shadow:0 14px 46px #183e3310}
+#gate .welcome{background:#fff1cd;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:44px 0 14px}#gate .welcome h2{padding:0 39px;font-size:clamp(2rem,3.6vw,2.65rem);line-height:1.09;color:#31331e;letter-spacing:-1.6px;align-self:start}#gate .welcome img{width:100%;display:block;margin-top:20px}
+#gate form{padding:clamp(28px,4vw,52px);align-self:center;min-width:0}#gate .flag{color:var(--green);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:7px}#gate h1{font-size:clamp(26px,3.1vw,34px);letter-spacing:-1.35px;line-height:1.2;margin:13px 0 12px}
+#gate p{line-height:1.65;font-size:16px;color:#546762}#gate .field{display:block;font-weight:bold;font-size:14px;margin-top:24px}#gate #code{box-sizing:border-box;border:1px solid #bacbc1;width:100%;padding:14px;border-radius:12px;background:#fcfdfb;margin-top:6px;font-size:16px}#gate #code:focus-visible{outline:2px solid var(--green);outline-offset:2px}#gate .check{display:flex;gap:9px;align-items:center;cursor:pointer;font-size:14px;margin:17px 0 22px}#gate .check input{appearance:auto;accent-color:var(--green);height:17px;width:17px;margin:0}#gate button{width:100%;padding:15px 14px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:12px}#gate #error{font-size:14px;color:#a13721;margin-top:12px}#gate #error:empty{margin:0}
+@media(max-width:710px){#gate{padding:22px 15px}#gate .wrap{max-width:448px}#gate .word{margin:0 0 16px;font-size:22px}#gate .word img{width:34px;height:34px}#gate .gatebox{grid-template-columns:1fr;border-radius:22px}#gate .welcome{padding:8px 0 0;flex-direction:row;overflow:hidden}#gate .welcome h2{font-size:clamp(21px,5.6vw,28px);padding:0 0 0 23px;letter-spacing:-.8px;align-self:center;line-height:1.1}#gate .welcome img{width:52%;margin:0 0 -2px}#gate form{padding:26px 23px 30px}#gate p{font-size:15px}#gate .field{margin-top:16px}}
+</style><script src="icons.js" defer></script><script src="app.js" defer></script><script src="unlock.js" defer></script></head>
+<body><template id="inside"><!--LAYOUT--></template>
+<div id="gate" role="main"><div class="wrap"><div class="word"><img src="assets/mark.svg" width="41" height="41" alt="">Daymark</div>
+<div class="gatebox"><div class="welcome"><h2>90 days of<br>English practice</h2><img src="assets/hello.png" alt=""></div>
+<form id="access">
+<span class="flag"><svg width="15" height="16" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="16" height="12" rx="3"/><path d="M5 9V6a5 5 0 0 1 10 0v3M10 14v3"/></svg>Private course</span>
+<h1>Open your course</h1><p lang="bn">তোমার কোর্সের ব্যক্তিগত কোডটি নিচে পেস্ট করো। নিজের ডিভাইসে চাইলে কোডটি সেভ করে রাখতে পারো।</p>
+<label class="field" for="code">Access code</label><input type="password" id="code" autocomplete="off" required placeholder="Paste your code" spellcheck="false" autocapitalize="none">
+<label class="check"><input type="checkbox" id="remember">Remember on this device</label>
+<button class="btn primary" id="enter" type="submit">Open Daymark <span aria-hidden="true">→</span></button>
+<p lang="bn" id="error" role="alert"></p><noscript>কোর্সটি খুলতে JavaScript চালু করো।</noscript>
+</form></div></div></div></body></html>
