@@ -1,0 +1,17 @@
+/dist/
+/demo-dist/
+/private/
+.env*
+!.env.example
+.vercel/
+node_modules/
+.DS_Store
+*.zip
+*.pdf
+*.mp3
+*.pem
+*.key
+*Access*.txt
+*access*.txt
+*.backup
+*.log
